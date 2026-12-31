@@ -1,5 +1,7 @@
 import React, { useState, useEffect } from "react";
 
+import { Typography } from "@bigbinary/neetoui";
+
 import PageLoader from "./commons/PageLoader";
 import PostCard from "./PostCard";
 import SideBar from "./SideBar";
@@ -30,13 +32,20 @@ const Dashboard = () => {
   if (loading) return <PageLoader />;
 
   return (
-    <div className="flex flex-row">
+    <div className="flex min-h-screen bg-white">
       <SideBar />
-      <div className="m-4 flex flex-col">
-        {posts.map(post => (
-          <PostCard key={post.id} post={post} />
-        ))}
-      </div>
+      <main className="flex-1 px-10 py-10">
+        <div className="max-w-5xl">
+          <Typography className="mb-8 font-bold tracking-tight" style="h1">
+            Blog posts
+          </Typography>
+          <div className="flex flex-col">
+            {posts.map(post => (
+              <PostCard key={post.id} post={post} />
+            ))}
+          </div>
+        </div>
+      </main>
     </div>
   );
 };
