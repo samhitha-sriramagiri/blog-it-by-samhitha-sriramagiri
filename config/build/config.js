@@ -15,6 +15,7 @@ const alias = {
   common: absolutePath("src/common"),
   components: absolutePath("src/components"),
   assets: absolutePath("../assets"),
+  util: require.resolve("util/"),
 };
 
 export { alias };
