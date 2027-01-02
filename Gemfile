@@ -68,3 +68,5 @@ gem "react-rails", "~> 2.7.1"
 
 gem "sprockets"
 gem "sprockets-rails"
+
+gem "data_migrate"
