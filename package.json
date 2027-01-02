@@ -68,6 +68,7 @@
     "babel-plugin-macros": "^3.1.0",
     "buffer": "^6.0.3",
     "crypto-browserify": "^3.12.1",
+    "dayjs": "^1.11.23",
     "esbuild-plugin-svgr": "^3.1.0",
     "esbuild-plugins-node-modules-polyfill": "^1.6.8",
     "esbuild-sass-plugin": "^3.3.1",
